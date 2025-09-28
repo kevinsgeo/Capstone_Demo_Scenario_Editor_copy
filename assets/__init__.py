@@ -1,0 +1,2 @@
+# Asset files (images, etc.)
+

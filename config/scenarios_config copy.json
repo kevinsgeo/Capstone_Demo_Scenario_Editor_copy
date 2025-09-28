@@ -1,0 +1,1399 @@
+{
+    "scenarios": {
+        "1": {
+            "name": "Cheese Platform - Price Updates",
+            "description": "E-commerce pricing widget failure scenario for cheese marketplace",
+            "freshdesk": {
+                "summary": "Immediate Attention Needed: Price Updates Not Working [Account: AF765]",
+                "description": "<div style=\"font-size: 18px; font-family: Arial, sans-serif;\">\n  <p>Hi,</p>\n  <p>\n    Since yesterday, none of my price updates are showing on the store. This is completely unacceptable — it's disrupting my business and costing me sales.\n  </p>\n  <p>\n    I need this fixed <strong style=\"font-size: 18px;\">immediately</strong>. Please respond with an update ASAP.\n  </p>\n  <p>\n\n    Thanks,<br>\n    Your Unhappy Customer<br>\n  </p>\n</div>",
+                "random_summaries": [
+                    "Critical Bug: Product Images Not Displaying on Storefront [Account: CM432]",
+                    "Urgent: Checkout Process Fails at Payment Step [Account: BR218]",
+                    "High Priority: Inventory Sync Delay Between Seller Dashboard and Store [Account: CH907]",
+                    "Immediate Attention: Unable to Add New Cheese Varieties to Catalog [Account: LV554]",
+                    "System Error: Order Confirmation Emails Not Triggering [Account: GM121]",
+                    "Checkout Discount Codes Not Applying Correctly [Account: SB789]",
+                    "Pricing Discrepancy: Bulk Order Prices Calculating Incorrectly [Account: TN645]",
+                    "UI Issue: Mobile View Layout Broken on Product Pages [Account: FH332]",
+                    "Performance Concern: Storefront Loading Slowly During Peak Hours [Account: PD556]",
+                    "Login Authentication Fails for Cheese Maker Portal [Account: RQ890]"
+                ],
+                "agent_response": "\n<div class=\"support-agent-response\">\n    \n    <p>Thanks Strudel for the this analysys</p>\n    \n    <p>Eng. team I was able to reproduce this issue in our staging environment. \n    <strong>Environment:</strong>\n    <ul>\n        <li>OS: Windows 10</li>\n        <li>Browser: Chrome</li>\n        <li>Version: 114.0.5735.198</li>\n        <li>Log-id: baf4e90d-e83e-4282-8878-7bb2a278390e</li>\n    </ul>\n    <strong>Steps to reproduce:</strong>\n    <ol>\n        <li>For products in the soft-cheese category, the price is not updated in the store.</li>\n    </ol>\n    <p>Strudelbot please open a jira bug for this issue</p>\n</div>\n\n"
+            },
+            "jira": {
+                "title": "Price Updates Failing on 'soft-cheese' Widget – Urgent",
+                "sub_tasks": {
+                    "title": "Pricing redirection not implemented",
+                    "description": "Add mapping for the new pricing endpoints to the pricing service",
+                    "tasks": [
+                        {
+                            "title": "implement pricing redirection",
+                            "description": "implement pricing redirection"
+                        },
+                        {
+                            "title": "Integration test for pricing redirection",
+                            "description": ""
+                        },
+                        {
+                            "title": "Deployment approval",
+                            "description": ""
+                        }
+                    ]
+                }
+            },
+            "slack": {
+                "deployment_message": "Bug {jira_bug_id} has been deployed to production."
+            },
+            "strudel": {
+                "l1_response_template": "scenario_1_l1_response"
+            }
+        },
+        "2": {
+            "name": "Banking Platform - Identity Verification",
+            "description": "Financial services identity verification timeout scenario",
+            "freshdesk": {
+                "summary": "Immediate Attention Needed: Users are not able to create accounts [Account: LAKEVIEWBANK]",
+                "description": "\n<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; line-height: 1.6;\">\n\n    <p>Hi Midwest Financial Systems Support,</p>\n    <br>\n    <p>We're experiencing intermittent issues with our online account opening process. \n    The pattern is random - some customers get through fine, others hit an error: \n    \"Unable to verify identity at this time. Please try again later.\" When they retry later, it usually works.\n    </p><br>\n    <p>This is happening 2-3 times per week that we know of. We're losing potential customers who give up and go to competitors instead.\n    </p><br>\n    <p>Our Q3 new account goals are already behind. Can someone please investigate ASAP!?\n    </p><br>\n    <p>Thanks,<br>\n    Sarah Martinez<br>\n    VP Digital Banking<br>\n    Lakeview Community Bank<br>\n    (715) 555-0142</p>\n</div>        \n",
+                "random_summaries": [
+                    "Password Reset Not Working for Admin Users [Account: FIRSTNATIONALOH]",
+                    "Urgent: Mobile Banking Login Fails for iOS Users [Account: PINENATIONALME]",
+                    "Customer Unable to Find Wire Transfer Option in Portal [Account: VALLEYCUIL]",
+                    "High Priority: Loan Application Status Not Updating in Customer Portal [Account: SUMMITBANKTX]",
+                    "Request: Change Daily Transaction Limit for Business Accounts [Account: COASTALCUFL]",
+                    "Immediate Attention: Wire Transfer Module Rejecting Valid Routing Numbers [Account: MOUNTAINBANKCO]",
+                    "User Training: Staff Cannot Access New Compliance Dashboard [Account: RIVERSIDECUCA]",
+                    "System Error: Daily Regulatory Reports Not Generating [Account: PIONEERBANKND]",
+                    "Account Lockout: Multiple Failed Login Attempts for Teller Station [Account: PRAIRIECUMN]",
+                    "Identity Verification API Returning Inconsistent Results [Account: EAGLEBANKMT]",
+                    "Simple Config: Enable Saturday Processing for ACH Transfers [Account: HARBORBANKOR]",
+                    "Transaction History Export Corrupting PDF Files [Account: UNITYBANKWA]",
+                    "Password Policy Questions for New Employee Onboarding [Account: HERITAGECUSC]",
+                    "UI Issue: Account Balance Display Formatting Error on Statements [Account: TRUSTVALEYBANKID]",
+                    "Performance Concern: Core Banking Integration Slowing During End-of-Day Processing [Account: COMMUNITYFIRSTMI]",
+                    "How to Setup New Branch Location in System [Account: STATEFARMBANKAL]",
+                    "Authentication Timeout: Customer Portal Sessions Expiring Too Quickly [Account: LIBERTYBANKNV]",
+                    "Debit Card Activation System Not Sending SMS Codes [Account: GOLDENSTATECULV]",
+                    "Request: Add New Holiday to Processing Calendar [Account: KEYSTONEBANKPA]"
+                ],
+                "agent_response": "\n<div class=\"support-agent-response\">\n    \n    <p>Thanks Strudel for the recomendation I'll work through these systematically:</p>\n    \n    <p><strong>Regarding Sky-Dev-65745:</strong> I reviewed the case, but it is an old one and seems unrelated to track mode. The battery drain issue was different from our current situation, so it won't provide useful comparison data for this Active Track collision incident.</p>\n    \n    <p><strong>Regarding Salesforce-63212:</strong> I don't have direct access to Salesforce cases from other accounts due to privacy restrictions. Could you clarify if this is a related case we can legally access, or should I search our internal system for similar \"subject lost\" incidents instead? If it's a referral case, I'd need proper authorization to review Account AF765's data.</p>\n    \n    <p><strong>For the flight video verification:</strong> I got the video. You can see that 0.3 second before end of video a tree branch moved into the frame. Seems like very windy.</p>\n    <p>Strudelbot please open a jira bug for this issue</p>\n</div>\n"
+            },
+            "jira": {
+                "title": "Identity Verification Issue in Online Account Opening Process",
+                "sub_tasks": {
+                    "title": "Fix identity verification issue",
+                    "description": "Fix identity verification timeout issue",
+                    "tasks": [
+                        {
+                            "title": "Fix identity verification issue",
+                            "description": "Fix identity verification timeout issue"
+                        },
+                        {
+                            "title": "Integration test for identity verification issue",
+                            "description": ""
+                        },
+                        {
+                            "title": "Deployment approval",
+                            "description": ""
+                        }
+                    ]
+                }
+            },
+            "slack": {
+                "deployment_message": "Bug {jira_bug_id} has been deployed to production."
+            },
+            "strudel": {
+                "l1_response_template": "scenario_2_l1_response"
+            }
+        },
+        "3": {
+            "name": "Drone Platform - Battery Emergency",
+            "description": "Drone battery critical alert and emergency landing scenario",
+            "freshdesk": {
+                "summary": "R20 Emergency Landing - Battery Critical Alert During Flight [Account: CHENAIREAL]",
+                "description": "\n<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; font-size: 18px; line-height: 1.6;\">\n\n    <p>Hi Support,</p>\n    <p>My R20 performed an emergency landing about 4 minutes into flight today. Got a \"Battery Critical\" alert and the drone automatically descended. Battery showed full charge before takeoff.</p>\n    <p>Flight log attached. Need to know if this is a defective battery before I can use the drone again.</p>\n    <p>Thanks,<br>\n    Mike Chen<br>\n    Chen Aerial Inspections<br>\n    mike@chenaerial.com</p>\n</div>        \n",
+                "random_summaries": [
+                    "R20 GPS Signal Loss During Urban Canyon Flight - Need Guidance [Account: CITYOFCHICAGO]",
+                    "Tracking Mode Lost Subject Unexpectedly [Account: USFORESTRY]",
+                    "X2 Obstacle Avoidance Sensitivity Adjustment for Dense Forest Operations [Account: USFORESTRY]",
+                    "R20 Controller Battery Draining Faster Than Expected in Cold Weather [Account: ALASKAPIPELINE]",
+                    "X2 Video Transmission Range Reduced in High RF Environment [Account: PORTOFLA]",
+                    "R20 Gimbal Calibration Needed After Transport in Pelican Case [Account: BORDERPATROL]]",
+                    "X2 Wind Resistance Limits for Coastal Inspection Missions [Account: CHEVRONOIL]",
+                    "R20 Propeller Installation Difficulty - Seeking Best Practices [Account: UNIONPACIFIC]",
+                    "X2 Flight Time Optimization for Extended Perimeter Patrols [Account: TXDPS]",
+                    "R20 Battery Capacity Degradation in Hot Weather [Account: CITYOFCHICAGO]"
+                ]
+            },
+            "jira": {
+                "title": "R20 Emergency Landing - Battery Critical Alert During Flight [Account: CHENAIREAL]",
+                "sub_tasks": {
+                    "title": "Fix LiDAR sensor frequency reduction in low battery mode",
+                    "description": "Fix LiDAR sensor frequency reduction in low battery mode",
+                    "tasks": [
+                        {
+                            "title": "Fix LiDAR sensor frequency reduction in low battery mode",
+                            "description": "Fix LiDAR sensor frequency reduction in low battery mode"
+                        },
+                        {
+                            "title": "Integration test for LiDAR sensor frequency reduction in low battery mode",
+                            "description": ""
+                        },
+                        {
+                            "title": "Deployment approval",
+                            "description": ""
+                        }
+                    ]
+                }
+            },
+            "slack": {
+                "deployment_message": "Bug {jira_bug_id} has been deployed to production."
+            },
+            "strudel": {
+                "l1_response_template": "scenario_3_l1_response"
+            }
+        },
+        "5": {
+            "name": "Banking Platform - PDF Generation",
+            "description": "Financial services PDF generation concurrency failure scenario",
+            "freshdesk": {
+                "summary": "Immediate Attention Needed: ClearDecision Credit Letters are not working [Account: LAKEVIEWBANK]",
+                "description": "\n<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; line-height: 1.6;\">\n\n   <p>Hi Midwest Financial Systems Support,</p>\n   <br>\n   <p>We're having issues with our ClearDecision Credit Letters feature. \n   We just set up the overnight batch process to generate PDFs, some of them process fine, others fail and return an error message: \n   \"PDF Generation Failed. Please retry.\"\n   </p><br>\n   <p>We've had to assign a worker to check the batch each morning and re-run the failed letters one by one, which is slowing down our credit decision communications to applicants.\n   </p><br>\n   <p>Can someone please investigate ASAP!?\n   </p><br>\n   <p>Thanks,<br>\n   Sarah Martinez<br>\n   VP Digital Banking<br>\n   Lakeview Community Bank<br>\n   (715) 555-0142</p>\n   \n   <br>\n   <div style=\"text-align: center; margin-top: 20px;\">\n      <img src=\"https://i.imghippo.com/files/DALZ1188MJQ.png\" alt=\"Supporting Documentation\" style=\"max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;\">\n   </div>\n</div>        \n",
+                "random_summaries": [
+                    "Password Reset Not Working for Admin Users [Account: FIRSTNATIONALOH]",
+                    "Urgent: Mobile Banking Login Fails for iOS Users [Account: PINENATIONALME]",
+                    "Customer Unable to Find Wire Transfer Option in Portal [Account: VALLEYCUIL]",
+                    "High Priority: Loan Application Status Not Updating in Customer Portal [Account: SUMMITBANKTX]",
+                    "Request: Change Daily Transaction Limit for Business Accounts [Account: COASTALCUFL]",
+                    "Immediate Attention: Wire Transfer Module Rejecting Valid Routing Numbers [Account: MOUNTAINBANKCO]",
+                    "User Training: Staff Cannot Access New Compliance Dashboard [Account: RIVERSIDECUCA]",
+                    "System Error: Daily Regulatory Reports Not Generating [Account: PIONEERBANKND]",
+                    "Account Lockout: Multiple Failed Login Attempts for Teller Station [Account: PRAIRIECUMN]",
+                    "Identity Verification API Returning Inconsistent Results [Account: EAGLEBANKMT]",
+                    "Simple Config: Enable Saturday Processing for ACH Transfers [Account: HARBORBANKOR]",
+                    "Transaction History Export Corrupting PDF Files [Account: UNITYBANKWA]",
+                    "Password Policy Questions for New Employee Onboarding [Account: HERITAGECUSC]",
+                    "UI Issue: Account Balance Display Formatting Error on Statements [Account: TRUSTVALEYBANKID]",
+                    "Performance Concern: Core Banking Integration Slowing During End-of-Day Processing [Account: COMMUNITYFIRSTMI]",
+                    "How to Setup New Branch Location in System [Account: STATEFARMBANKAL]",
+                    "Authentication Timeout: Customer Portal Sessions Expiring Too Quickly [Account: LIBERTYBANKNV]",
+                    "Debit Card Activation System Not Sending SMS Codes [Account: GOLDENSTATECULV]",
+                    "Request: Add New Holiday to Processing Calendar [Account: KEYSTONEBANKPA]"
+                ]
+            },
+            "jira": {
+                "title": "ClearDecision PDF Generation Failures During Batch Processing",
+                "description": {
+                    "version": 1,
+                    "type": "doc",
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Multiple customers experiencing PDF generation failures during overnight batch processing. "
+                                },
+                                {
+                                    "type": "hardBreak"
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "Hypothesis:",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " This appears to be related to a known issue in the react-pdf library (v4.0.0+) that occurs during concurrent PDF generation attempts."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Affected Customers"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "LAKEVIEWBANK (confirmed - 41/68 failures)"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "VALLEYCUIL (suspected - concurrent errors)"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Error Details"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "codeBlock",
+                            "attrs": {
+                                "language": "text"
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "AiLetterGenerationFatalError: Failed to generate ClearDecision PDF: Expected null or instance of Config, got an instance of Config"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Hypothesis:",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " This appears to match a binding error in the react-pdf library that occurs \"when quickly calling loadYoga() multiple times (in a script or web server that generates PDFs, for example), Yoga would try to initialize multiple times and eventually throw a strange error like: Expected null or instance of Config, got an instance of Config\""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Technical Analysis"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "If confirmed,",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " the error likely originates from the "
+                                },
+                                {
+                                    "type": "text",
+                                    "text": "Yoga layout engine",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " within react-pdf library:"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Timing:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Concentrated failures (12:01-12:06am) align with concurrent batch processing"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Pattern:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Similar error pattern occurs when \"quickly calling loadYoga() multiple times\" during concurrent PDF generation"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Workaround Success:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Manual retry works because it may process PDFs sequentially rather than concurrently"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Potential Solutions to Test"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Option 1: Implement PDF Generation Queue",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " (Recommended for testing)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Similar issues have been resolved by implementing \"a queue to prevent the server from trying to render multiple PDFs at once\""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Option 2: Apply Community Fix",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " (If hypothesis confirmed)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Community fix available via \"patch-package or it's bun / pnpm equivalents\""
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "PR #2878 in react-pdf repository addresses this exact error pattern"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Option 3: Library Update",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Monitor react-pdf releases for official fix inclusion"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Validation Steps"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Confirm hypothesis:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Review our react-pdf version and usage patterns"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Test theory:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Implement PDF generation queue to prevent concurrent processing"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Measure impact:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Compare failure rates before/after queue implementation"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Validate fix:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Test queue implementation with batch processing"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Customer confirmation:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Verify resolution with affected customers"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Implementation Plan"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "orderedList",
+                            "attrs": {
+                                "order": 1
+                            },
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Immediate:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Validate hypothesis by checking react-pdf usage in our codebase"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Short-term:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Test single-threaded PDF generation queue"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "If confirmed:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Apply community patch or implement permanent queue solution"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Long-term:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " Update to fixed react-pdf version when available"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "External References"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "React-PDF Issue #2892",
+                                                    "marks": [
+                                                        {
+                                                            "type": "link",
+                                                            "attrs": {
+                                                                "href": "https://github.com/diegomura/react-pdf/issues/2892"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Community Fix PR #2878",
+                                                    "marks": [
+                                                        {
+                                                            "type": "link",
+                                                            "attrs": {
+                                                                "href": "https://github.com/diegomura/react-pdf/pull/2878"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Attachments"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Application Log Files"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Customer Error Reports"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "System Performance Metrics"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Customer Screenshot - PDF Generation Timeline:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "mediaSingle",
+                                            "attrs": {
+                                                "layout": "center"
+                                            },
+                                            "content": [
+                                                {
+                                                    "type": "media",
+                                                    "attrs": {
+                                                        "type": "external",
+                                                        "url": "https://i.imghippo.com/files/DALZ1188MJQ.png",
+                                                        "alt": "pdf_generation_batch_failures_timeline.png"
+                                                    }
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "📄 pdf_generation_batch_failures_timeline.png (Shows LAKEVIEWBANK's batch processing errors with timestamps confirming 12:01-12:06am timeframe and 41/68 failure count)",
+                                                    "marks": [
+                                                        {
+                                                            "type": "code"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rule"
+                        },
+                        {
+                            "type": "heading",
+                            "attrs": {
+                                "level": 2
+                            },
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Investigation Process"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Based on the customer support ticket from LakeView Community Bank reporting intermittent PDF generation failures during overnight batch processing, I initiated a log review to identify the root cause. The customer provided a screenshot showing their batch processing dashboard, which was instrumental in determining the exact timeframe and confirming the failure count."
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Initial Findings:",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Customer screenshot confirmed 41 of 68 ClearDecision letters failed during overnight batch (60% failure rate) for LAKEVIEWBANK"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Error message shown to users: \"PDF Generation Failed. Please retry\""
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Workaround: Manual re-processing in morning (successful)"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Log Analysis:",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "bulletList",
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Found 75 instances of AiLetterGenerationFatalError between 12:01am-12:06am"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Error occurs at HandleAiLetterGenResponseUseCase.execute line 96:19"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Two clients affected concurrently: LAKEVIEWBANK and VALLEYCUIL"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Chain of Reasoning:",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "orderedList",
+                            "attrs": {
+                                "order": 1
+                            },
+                            "content": [
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Timeline Analysis:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " The customer screenshot clearly showed a 5-minute error window (12:01-12:06am) with 75 failures, suggesting a system-wide issue rather than individual request problems. This timing coincided with typical overnight batch processing schedules."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Concurrency Clue:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " The fact that multiple customers (LAKEVIEWBANK, VALLEYCUIL) experienced errors simultaneously was a strong indicator of a shared resource or library issue rather than customer-specific data problems."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Success Pattern:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " The key insight was that manual re-runs worked consistently. This suggested the underlying PDF generation logic was sound, but something about concurrent/batch processing was causing failures."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Error Message Analysis:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " The cryptic error \"Expected null or instance of Config, got an instance of Config\" didn't match typical application validation errors. The paradoxical nature (receiving exactly what was expected but still failing) suggested a deeper library-level issue."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Search Strategy:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " I searched for this exact error message rather than paraphrasing it, which led directly to the react-pdf GitHub issues where this specific error pattern was documented."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "listItem",
+                                    "content": [
+                                        {
+                                            "type": "paragraph",
+                                            "content": [
+                                                {
+                                                    "type": "text",
+                                                    "text": "Root Cause Hypothesis:",
+                                                    "marks": [
+                                                        {
+                                                            "type": "strong"
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "type": "text",
+                                                    "text": " The react-pdf issue #2892 and PR #2878 suggest that this exact error occurs when the Yoga layout engine tries to initialize multiple times during concurrent PDF generation - which would match our batch processing scenario."
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Key Insight:",
+                                    "marks": [
+                                        {
+                                            "type": "strong"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "text",
+                                    "text": " The manual retry success might not be due to data fixes, but because individual retries process sequentially rather than concurrently, potentially avoiding a Yoga initialization race condition."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "sub_tasks": {
+                    "title": "PDF Generation Queue Implementation",
+                    "description": "Implement single-threaded PDF generation queue to prevent concurrency issues",
+                    "creates_subtasks": false,
+                    "tasks": []
+                }
+            },
+            "slack": {
+                "blocks": [
+                    {
+                        "type": "section",
+                        "text": {
+                            "type": "mrkdwn",
+                            "text": ":computer: *Deployment Completed* :white_check_mark:"
+                        }
+                    },
+                    {
+                        "type": "divider"
+                    },
+                    {
+                        "type": "section",
+                        "fields": [
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Issue Type:*\nClearDecision PDF Generation Concurrency Fix"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Environment:*\nprod"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Deployed by:*\nMidwest Financial Systems DevOps :bank:"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Start Time:*\n{four_minutes_ago} :alarm_clock:"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*End Time:*\n{current_time} :clock3:"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Build Number:*\n#251"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Repository:*\ncleardecision-pdf-service :page_facing_up:"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*GitHub Changes:*\n<https://github.com/Midwest-Financial-Systems/cleardecision-pdf-service/commit/d9f8b42c1a7e55f83bcc9def707c3efba03556f7|View Changes> :link:"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Engineering Investigation:*\n<{jira_bug_url}|View Ticket> :link:"
+                            },
+                            {
+                                "type": "mrkdwn",
+                                "text": "*Original Customer Issue:*\n<{fresh_desk_issue_url}|View Issue> :link:"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "divider"
+                    },
+                    {
+                        "type": "section",
+                        "text": {
+                            "type": "mrkdwn",
+                            "text": "*Summary of the Change:* The engineering team identified and resolved a critical concurrency issue in the react-pdf library that was causing ClearDecision letter generation failures during batch processing. The problem occurred when multiple customers ran batch jobs simultaneously around midnight, causing a race condition in the Yoga layout engine initialization. We've deployed a fix that implements proper synchronization and retry logic to handle concurrent PDF generation requests gracefully."
+                        }
+                    },
+                    {
+                        "type": "section",
+                        "text": {
+                            "type": "mrkdwn",
+                            "text": "*Impact to Customers:* With this update, customers of LAKEVIEWBANK, VALLEYCUIL, and other affected institutions will experience zero PDF generation failures during overnight batch processing. The enhanced concurrency handling eliminates the 60% failure rate previously seen during peak processing times, ensuring reliable credit letter delivery for all batch operations."
+                        }
+                    },
+                    {
+                        "type": "section",
+                        "text": {
+                            "type": "mrkdwn",
+                            "text": "*Customer Support Action Required:* Please notify all affected customers (particularly those with batch processing between 12:00-12:30am) that the issue has been resolved and they can resume normal operations. Reference ticket ID DEV-410 for any follow-up questions. Remove any timing workarounds that were previously recommended."
+                        }
+                    }
+                ]
+            },
+            "strudel": {
+                "l1_response_template": "scenario_5_l1_response"
+            }
+        }
+    }
+}
